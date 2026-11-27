@@ -1,0 +1,2 @@
+# Load-forecasting-feeder-clustering-SOM-map-and-analysis-of-speed-panels-dashboards
+An integrated Electrical Engineering and Machine Learning project exploring four applications: electrical load forecasting using Random Forest, feeder profile clustering with K-Means, topological mapping using Self-Organizing Maps (SOM), and associative memory-based anomaly screening of synthetic traffic sign images using Hopfield Networks.
